@@ -84,6 +84,15 @@ $ ./mongod
 
 3) db접속확인
 $ mongo
+
+4) admin계정 사용 
+$ use admin 
+ 
+5) 스크립스 실행  
+$ load ("custs.sql") 
+$ load ("numrscs.sql") 
+$ load ("prods.sql") 
+$ load ("users.sql") 
   
 [mongodb] 사용
 help [option]: 문법에 대한 도움말을 보여준다. option 인수로 도움말이 필요한 특정 영역을 지정할 수 있다.  
