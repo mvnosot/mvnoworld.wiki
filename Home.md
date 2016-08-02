@@ -162,11 +162,11 @@ $npm install --save method-override
 
 [git hub]
 
-git config --global user.name "..."
-git config --global user.email "..."
+git config --global user.name "[github name]"
+git config --global user.email "[github email]"
 git init
 
-git remote add origin git@github.com:...
+git remote add origin git@github.com:[github url]
 
 --git remote rm origin
 git remote -v
