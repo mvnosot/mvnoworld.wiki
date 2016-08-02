@@ -72,6 +72,8 @@ mongodb://scott:tiger@ds011963.mlab.com:11963/testmg
 
 
 2. mongodb c9로컬에서 실행하는 경우
+1)설치 : sudo apt-get install -y mongodb-org
+
 1)실행sh 생성
 $ mkdir data
 $ echo 'mongod --bind_ip=$IP --dbpath=data --nojournal --rest "$@"' > mongod
