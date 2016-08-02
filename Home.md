@@ -95,11 +95,10 @@ profile : 1밀리초 이상 걸린 가장 최근의 **system.profile` 항목들�
 log [name] : 로그인한 내역을 출력한다. name의 디폴트는 global 이다.
 exit : 데이터베이스를 종료한다.
 
-몽고DB 셸 메소드 이해
-
+[몽고DB 셸 메소드 이해]
 다음은 셸 메소드의 몇가지 예이다.
 
-load(script): 셸 내부의 자바스크립트 파일을 로드하고 실행한다.
+load(script): 셸 내부의 자바스크립트 파일을 로드하고 실행한다. -> load("/tmp/db_update.js")
 UUID(string): 32-바이트 16진수 문자열을 BSON UUID로 변환한다.
 db.auth(username, password): 현재 데이터베이스에 대해 접속 가능 여부를 확인한다.
 네이티브 메소드 전체 목록은 다음 URL에서 확인한다.
