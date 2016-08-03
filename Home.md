@@ -195,7 +195,7 @@ http://blog.naver.com/azure0777/220517947597
 form을 써서 Delete 신호를 보내야 하는데 대부분 브라우저가 post를 제외한 나머지 신호를 차단하므로 우회하기 위한 package 설치
 $npm install --save method-override 
 
-
+----------------------------------------------------------------------------
 [git hub]
 
 git config --global user.name "[github name]"
@@ -205,15 +205,21 @@ git init
 git remote add origin git@github.com:[github url]
 
 --git remote rm origin
+
 git remote -v
 
 --commit
+
 git add .
+
 git commit -m "First commit"
 
 --pull
+
 git pull [origin master]
 
 --push
+
 git push -u origin master
+
 git push
