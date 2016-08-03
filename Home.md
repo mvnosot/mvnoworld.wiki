@@ -63,6 +63,8 @@ node app.js를 사용하는 경우 내용 변경이 있을때마다 ctrl + c를 
 1. mongodb 클라우드서비스 신청
 https://mlab.com
 
+개발 공용 DB : ljw_mvno / mvno1234
+
 +To connect using the mongo shell:
 mongo ds011963.mlab.com:11963/testmg -u <dbuser> -p <dbpassword>
 
