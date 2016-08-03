@@ -8,39 +8,58 @@ Welcome to the mvnoworld wiki!
 $rm -rf *
 
 $mkdir mvnosot_app
+
 $cd mvnosot_app
 
 $npm init
 
 $npm install -g express-generator
+
 $express -f .
+
 $npm install;
+
 
 => 참고
 bin: www.js (express서버 실행 js)
+
 public: Static resource
+
 routes: view와 연결할 js(MVC패턴의 Controller)
+
 views: view(최초생성 .jade)
+
 app.js: 서버와 routes연결 및 서버셋팅 미들웨어
+
 package.json: 서버 npm module관리
 
+
 2. package.json에 dependencies 추가
+
 "ejs":"*"
 
 $npm install;
 
 3. app.js 코드변경
+
 app.set('view engine', 'ejs');
 
 views/index.ejs 파일생성
+
 <html>
+
 <head>
+
 <title></title>
+
 </head>
+
 <body><%=title%></body>
+
 </html>
 
 4. express서버실행(www.js)
+
 실행된 호스트명으로 접속
 
 
