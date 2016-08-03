@@ -142,15 +142,15 @@ use [database] : 현재 데이터베이스 핸들을 변경한다. 데이터베�
 
 show [option] : option 인수에 따라 목록을 보여준다. option의 값으로 다음 값들이 있다.  
 
-dbs : 데이터베이스의 목록을 출력한다.  
+1. dbs : 데이터베이스의 목록을 출력한다.  
 
-conllections : 현재 데이터베이스 컬렉션의 목록을 출력한다.  
+2. conllections : 현재 데이터베이스 컬렉션의 목록을 출력한다.  
 
-profile : 1밀리초 이상 걸린 가장 최근의 **system.profile` 항목들을 출력한다.  
+3. profile : 1밀리초 이상 걸린 가장 최근의 **system.profile` 항목들을 출력한다.  
 
-log [name] : 로그인한 내역을 출력한다. name의 디폴트는 global 이다.  
+4. log [name] : 로그인한 내역을 출력한다. name의 디폴트는 global 이다.  
 
-exit : 데이터베이스를 종료한다.  
+5. exit : 데이터베이스를 종료한다.  
 
   
 db.collection.insert(  
