@@ -139,6 +139,12 @@ $ load ("users.sql")
 
 mongod.exe –repair
 
+7) free space 오류 해결법
+2016-08-26T06:54:29.188+0000 [initandlisten] ERROR: Insufficient free space for journal files
+2016-08-26T06:54:29.188+0000 [initandlisten] Please make at least 3379MB available in /data/db/journal or use --smallfiles
+
+mongod --dbpath node_modules/mongodb/data --repair --repairpath node_modules/mongodb/data/journal
+
 [mongodb] 사용
 
 help [option]: 문법에 대한 도움말을 보여준다. option 인수로 도움말이 필요한 특정 영역을 지정할 수 있다. 
