@@ -133,6 +133,11 @@ $ load ("prods.sql")
 
 $ load ("users.sql") 
   
+6) DB 재기동 시 아래 오류 발생 대처법 
+
+"Unclean shutdown detected."
+
+mongod.exe –repair
 
 [mongodb] 사용
 
