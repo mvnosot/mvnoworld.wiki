@@ -14,6 +14,6 @@ server / port : ds019633.mlab.com / 19633
 
 Mode : Basic
 
-Database : mvnoworld
+Database : app.js 소스 참조
 
-User : soctt / tiger 
+User : app.js 소스 참조 
