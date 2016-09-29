@@ -10,8 +10,12 @@ Type : Replica...(mongo)
 
 server / port 정보 입력
 
+ds019633.mlab.com / 19633
+
 [ Authentication 탭 ]
 
 Mode : Basic
 
-User : 계정 정보 입력 
+Database : mvnoworld
+
+User : soctt / tiger 
