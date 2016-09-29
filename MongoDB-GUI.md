@@ -6,11 +6,9 @@ http://mongobooster.com/home
 
 [ Basic 탭 ]
 
-Type : Replica...(mongo)
+Type : Direct ..
 
-server / port 정보 입력
-
-ds019633.mlab.com / 19633
+server / port 정보 입력 (ds019633.mlab.com / 19633)
 
 [ Authentication 탭 ]
 
