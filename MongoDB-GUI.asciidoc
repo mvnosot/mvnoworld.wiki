@@ -4,13 +4,13 @@ MongoBooster
 
 http://mongobooster.com/home
 
-ljw_mvno / mvno1234
+[ Basic탭 ]
 
-server : ds011963.mlab.com 
-port : 11963
+Type : Direct Connection
+server / port 정보 입력
 
 [ Authentication ]
 
 Mode : Basic
 
-User : ljw_mvno / mvno1234 
+User : 계정 정보 입력 
