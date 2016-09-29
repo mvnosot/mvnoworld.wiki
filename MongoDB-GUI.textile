@@ -4,13 +4,10 @@ MongoBooster
 
 http://mongobooster.com/home
 
-[ Basic탭 ]
-
+[ Basic 탭 ]
 Type : Direct Connection
 server / port 정보 입력
 
-[ Authentication ]
-
+[ Authentication 탭 ]
 Mode : Basic
-
 User : 계정 정보 입력 
