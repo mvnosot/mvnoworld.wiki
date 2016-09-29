@@ -4,13 +4,13 @@ MongoBooster
 
 http://mongobooster.com/home
 
-[ Basic 탭 ]
+**[ Basic 탭 ]**
 
 Type : Direct ..
 
-server / port 정보 입력 (ds019633.mlab.com / 19633)
+server / port : ds019633.mlab.com / 19633
 
-[ Authentication 탭 ]
+**[ Authentication 탭 ]**
 
 Mode : Basic
 
