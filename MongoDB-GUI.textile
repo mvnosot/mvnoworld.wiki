@@ -5,7 +5,7 @@ MongoBooster
 http://mongobooster.com/home
 
 [ Basic 탭 ]
-Type : Direct Connection
+Type : Replica...(mongo)
 server / port 정보 입력
 
 [ Authentication 탭 ]
