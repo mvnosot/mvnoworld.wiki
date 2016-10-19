@@ -1,0 +1,1 @@
+<script src="https://gist.github.com/bergie/1226809.js"></script>
